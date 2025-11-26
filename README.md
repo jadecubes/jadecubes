@@ -15,13 +15,6 @@ I'm a versatile developer with a unique blend of hardware and software expertise
 - ✍️ Writing technical articles on [Medium](https://medium.com/@yufangSaid)
 - 🎨 Combining technical skills with design thinking
 
-## GitHub Stats
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=jadecubes&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" height="170" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=jadecubes&theme=tokyonight&hide_border=true" alt="GitHub Streak" height="170" />
-</div>
-
 ## Skills & Technologies
 
 ### Frontend Development
