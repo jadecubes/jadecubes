@@ -58,9 +58,6 @@ Check out my repositories to see what I've been working on! Here are some highli
 
 ---
 
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=jadecubes&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
-</div>
 
 <div align="center">
 
