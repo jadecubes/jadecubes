@@ -12,7 +12,7 @@ I'm a versatile developer with a unique blend of hardware and software expertise
 - 💻 Currently working as a Front-End Developer specializing in React
 - 🎯 Background in embedded systems and low-level programming (C/C++)
 - 🧠 Passionate about algorithms and data structures - I regularly solve problems to keep my skills sharp
-- ✍️ Writing technical articles on [Medium](https://medium.com/@yufangSaid)
+- ✍️ Writing technical articles on [jadecubes.github.io](https://jadecubes.github.io/)
 - 🎨 Combining technical skills with design thinking
 
 ## Skills & Technologies
